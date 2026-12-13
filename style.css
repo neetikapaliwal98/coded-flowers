@@ -1,0 +1,21 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: #090b18; overflow: hidden; }
+body { display: flex; flex-direction: column; font-family: ui-monospace, "Cascadia Mono", Consolas, Menlo, monospace; }
+#stage { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; }
+canvas { display: block; touch-action: none; cursor: crosshair; }
+#bar { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; padding: 10px; }
+input, button {
+  font: inherit; font-size: 14px; color: #f6e9f0; background: #171a2e;
+  border: 1px solid #33385a; border-radius: 999px; padding: 8px 16px;
+}
+input { width: 170px; }
+button { cursor: pointer; }
+button:hover, input:focus { border-color: #ff9ec4; outline: none; }
+button.accent { background: #ff9ec4; border-color: #ff9ec4; color: #2a0d1b; font-weight: 700; }
+#toast {
+  position: fixed; left: 50%; bottom: 76px; transform: translateX(-50%);
+  background: #fff1e6; color: #2a0d1b; padding: 10px 18px; border-radius: 999px;
+  font-size: 14px; opacity: 0; pointer-events: none; transition: opacity .3s; white-space: nowrap;
+}
+#toast.show { opacity: 1; }
+body.clean #bar { display: none; }

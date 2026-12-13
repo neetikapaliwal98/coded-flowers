@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>coded flowers 💐</title>
+  <meta name="description" content="A bouquet that grows out of code. Someone made this for you.">
+  <meta property="og:title" content="someone coded you flowers 💐">
+  <meta property="og:description" content="Open it and watch them bloom.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage">
+    <canvas id="canvas" aria-label="A bouquet of flowers growing out of code characters"></canvas>
+  </main>
+  <nav id="bar">
+    <input id="name" type="text" maxlength="24" placeholder="their name" aria-label="Name on the ribbon" spellcheck="false" autocomplete="off">
+    <button id="send" class="accent">send this bouquet 💐</button>
+    <button id="format">9:16</button>
+    <button id="replay">replay (R)</button>
+    <button id="full">full screen (F)</button>
+  </nav>
+  <div id="toast" role="status"></div>
+  <script src="bouquet.js"></script>
+</body>
+</html>
